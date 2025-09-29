@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
-    "start": "next start -p 10000",
-    "lint": "eslint"
+    "start": "next start",
+      "lint": "eslint"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
