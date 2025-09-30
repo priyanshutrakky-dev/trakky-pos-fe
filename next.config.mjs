@@ -1,7 +1,20 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        domains: ["storyset.com", "images.unsplash.com", "i.pravatar.cc"],
+        remotePatterns: [
+            {
+                protocol: "https",
+                hostname: "storyset.com",
+            },
+            {
+                protocol: "https",
+                hostname: "images.unsplash.com",
+            },
+            {
+                protocol: "https",
+                hostname: "i.pravatar.cc",
+            },
+        ],
     },
 };
 
